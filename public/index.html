@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Freez Store: магазин телефонов</title>
+  <meta name="description" content="32 телефона от 13 марок: сравнение, подбор по задаче и бюджету, доставка и гарантия.">
+  <meta property="og:title" content="Freez Store: магазин телефонов">
+  <meta property="og:description" content="32 телефона от 13 марок: сравнение, подбор по задаче и бюджету, доставка и гарантия.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#e9efeb">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/sofia-sans-extra-condensed-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/onest-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/hero.css">
+  <link rel="preload" href="img/hero-iphone-17-pro.svg" as="image">
+  <script src="js/site.js"></script>
+  <script src="js/phones.js" defer></script>
+  <script src="js/phone-art.js" defer></script>
+  <script src="js/tiles.js" defer></script>
+  <script src="js/home.js" defer></script>
+  <script src="js/vendor/gsap.min.js" defer></script>
+  <script src="js/vendor/ScrollTrigger.min.js" defer></script>
+  <script src="js/vendor/lenis.min.js" defer></script>
+  <script src="js/hero.js" defer></script>
+</head>
+<body>
+  <site-header></site-header>
+  <main id="main" tabindex="-1">
+    <section class="hero" aria-label="Freez Store, магазин телефонов">
+      <div class="hero__glow hero__glow--1"></div>
+      <div class="hero__glow hero__glow--2"></div>
+      <div class="hero__glow hero__glow--3"></div>
+      <div class="hero__word" aria-hidden="true"><span>F</span><span>r</span><span>e</span><span>e</span><span>z</span></div>
+      <div class="hero__grid wrap">
+        <div class="hero__copy">
+          <h1><span>32 телефона.</span> <span>Один ваш.</span></h1>
+          <p>Сравните камеру, батарею и вес до покупки. Выберите цвет и память: цена меняется сразу.</p>
+          <div class="hero__cta">
+            <a class="btn" href="catalog.html">Открыть каталог</a>
+            <a class="btn btn--ghost" href="#picker">Подобрать</a>
+          </div>
+        </div>
+        <div class="hero__object">
+          <div class="hero__move"><div class="hero__float"><div class="hero__persp">
+            <div class="card">
+              <i class="card__edge"></i><i class="card__edge"></i><i class="card__edge"></i>
+              <div class="view view--1">
+                <img src="img/hero-iphone-17-pro.svg" width="210" height="440" alt="">
+                <p class="view__name">iPhone 17 Pro</p>
+                <p class="view__num">48<small>Мп</small></p>
+                <figure class="view__chart"><svg viewBox="0 0 146 35" fill="#fff" aria-hidden="true"><circle cx="5" cy="30" r="4"/><circle cx="24" cy="27.5" r="6.5"/><circle cx="50" cy="24.5" r="9.5"/><circle cx="85" cy="21" r="13"/><circle cx="129" cy="18" r="16"/></svg><figcaption>приближение от 13 до 200 мм</figcaption></figure>
+              </div>
+              <div class="view view--2" aria-hidden="true">
+                <img src="img/hero-poco-x7-pro.svg" width="210" height="440" alt="">
+                <p class="view__name">POCO X7 Pro</p>
+                <p class="view__num">6000<small>мА·ч</small></p>
+                <figure class="view__chart"><svg viewBox="0 0 146 35" fill="#fff" aria-hidden="true"><rect x="0" y="13.100000000000001" width="40" height="20.9" rx="4" opacity="0.5"/><rect x="49" y="11.3" width="40" height="22.7" rx="4" opacity="0.5"/><rect x="98" y="0" width="40" height="34" rx="4" opacity="1"/></svg><figcaption>iPhone 17, Galaxy S25 и POCO</figcaption></figure>
+              </div>
+              <div class="view view--3" aria-hidden="true">
+                <img src="img/hero-iphone-air.svg" width="210" height="440" alt="">
+                <p class="view__name">iPhone Air</p>
+                <p class="view__num">165<small>г</small></p>
+                <figure class="view__chart"><svg viewBox="0 0 146 35" fill="#fff" aria-hidden="true"><path d="M6 20h134" stroke="#fff" stroke-width="1.5" opacity=".6"/><circle cx="16" cy="20" r="8" opacity="1"/><circle cx="38" cy="20" r="4.5" opacity="0.6"/><circle cx="90" cy="20" r="4.5" opacity="0.6"/><circle cx="116" cy="20" r="4.5" opacity="0.6"/><circle cx="141" cy="20" r="4.5" opacity="0.6"/></svg><figcaption>на 12 г легче, чем iPhone 17</figcaption></figure>
+              </div>
+              <div class="card__gloss"><div class="card__shine"></div></div>
+            </div>
+          </div></div></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="sheet">
+      <section class="sec wrap" aria-label="Марки"><h2 class="sr">Марки</h2><ul class="brands" id="brands"></ul></section>
+
+      <section class="sec wrap">
+        <div class="sec__head"><h2>С чего начать</h2><p class="lead">Пять телефонов под разные задачи: для съёмки, для работы, для игр и один просто непохожий на другие.</p></div>
+        <div class="start" id="start"></div>
+      </section>
+
+      <section class="sec wrap" id="picker" tabindex="-1">
+        <div class="pick">
+          <form id="pick">
+            <h2>Подбор за минуту</h2>
+            <p class="lead" style="margin:16px 0 28px">Отметьте главное. Справа останутся три самых подходящих телефона.</p>
+            <fieldset><legend>Что важнее всего</legend><div class="chips" id="pick-tasks"></div></fieldset>
+            <fieldset><legend>Система</legend><div class="chips">
+              <label class="chip"><input type="radio" name="os" value="" checked><span>Любая</span></label>
+              <label class="chip"><input type="radio" name="os" value="iOS"><span>iOS</span></label>
+              <label class="chip"><input type="radio" name="os" value="Android"><span>Android</span></label></div></fieldset>
+            <label class="field-title" for="max">Бюджет</label>
+            <output class="range-out" id="pick-max" for="max"></output>
+            <input class="range" id="max" name="max" type="range" min="500000" max="24000000" step="500000" value="13500000">
+            <p id="pick-status" role="status"></p>
+          </form>
+          <div class="pick__out" id="pick-out"></div>
+        </div>
+      </section>
+
+      <section class="fold" aria-labelledby="fold-h">
+        <div class="wrap fold__in">
+          <div><h2 id="fold-h">Складные: планшет или пудреница</h2><p>Fold раскрывается в экран на 8 дюймов для таблиц и кино. Flip складывается пополам и занимает половину кармана.</p><a class="btn btn--light" href="catalog.html?task=fold">Смотреть складные</a></div>
+          <div class="fold__art" id="folds"></div>
+        </div>
+      </section>
+
+      <section class="sec">
+        <div class="wrap sec__head"><h2>До 7,5 млн сум</h2><a class="btn btn--ghost" href="catalog.html?max=7500000&amp;sort=price">Все до 7,5 млн сум</a></div>
+        <div class="rail" id="budget" tabindex="0" role="region" aria-label="Телефоны до 7,5 миллиона сумов"></div>
+      </section>
+
+      <section class="sec wrap">
+        <div class="sec__head"><h2>Вечный спор</h2><p class="lead">Два самых больших флагмана рядом. Оранжевым подчёркнуто, кто сильнее в каждой строке.</p></div>
+        <div class="duel" id="duel"></div>
+      </section>
+
+      <section class="sec wrap">
+        <div class="sec__head"><h2>Не только продаём</h2></div>
+        <div class="serv">
+          <a class="serv__item serv__item--a" href="help.html#tradein"><img src="/.netlify/images?url=/img/tradein.jpg&amp;w=900&amp;fm=webp" srcset="/.netlify/images?url=/img/tradein.jpg&amp;w=450&amp;fm=webp 450w, /.netlify/images?url=/img/tradein.jpg&amp;w=900&amp;fm=webp 900w" data-src="img/tradein.jpg" sizes="(max-width: 860px) 92vw, 30vw" width="895" height="1120" loading="lazy" alt="Стопка старых телефонов на деревянном кубике"><div><h3>Старый телефон в зачёт нового</h3><p>Оцениваем при вас и вычитаем сумму из чека.</p></div></a>
+          <a class="serv__item serv__item--b" href="help.html#repair"><img src="/.netlify/images?url=/img/repair.jpg&amp;w=1300&amp;fm=webp" srcset="/.netlify/images?url=/img/repair.jpg&amp;w=650&amp;fm=webp 650w, /.netlify/images?url=/img/repair.jpg&amp;w=1300&amp;fm=webp 1300w" data-src="img/repair.jpg" sizes="(max-width: 860px) 92vw, 60vw" width="1344" height="756" loading="lazy" alt="Разобранный телефон и инструменты на зелёном фоне"><div><h3>Ремонт</h3><p>Экран, батарея, разъём. Сначала диагностика и цена, потом работа.</p></div></a>
+          <a class="serv__item serv__item--c" href="help.html#warranty"><img src="/.netlify/images?url=/img/accessories.jpg&amp;w=800&amp;fm=webp" srcset="/.netlify/images?url=/img/accessories.jpg&amp;w=400&amp;fm=webp 400w, /.netlify/images?url=/img/accessories.jpg&amp;w=800&amp;fm=webp 800w" data-src="img/accessories.jpg" sizes="(max-width: 520px) 92vw, 24vw" width="1024" height="1024" loading="lazy" alt="Кабель, зарядка, чехол и наушники на голубом фоне"><div><h3>Гарантия и настройка</h3><p>Перенесём контакты и фото, проверим комплект до оплаты.</p></div></a>
+        </div>
+      </section>
+
+      <section class="sec wrap faq">
+        <h2>Частые вопросы</h2>
+        <div><details><summary>Можно ли проверить телефон до оплаты?<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 12h12M12 6v12"/></svg></summary><p>Да. Вскройте коробку, включите аппарат, сверьте IMEI на экране и на упаковке.</p></details><details><summary>Чем отличаются версии памяти?<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 12h12M12 6v12"/></svg></summary><p>Только объёмом хранилища и ценой. Скорость и камеры одинаковые. Для съёмки в 4K берите от 256 ГБ.</p></details><details><summary>Хватит ли батареи на день?<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 12h12M12 6v12"/></svg></summary><p>Почти всем современным телефонам хватает. Если носите павербанк, ищите от 5000 мА·ч: в каталоге есть сортировка по ёмкости.</p></details><details><summary>Что будет с моим старым телефоном?<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 12h12M12 6v12"/></svg></summary><p>Сделайте копию данных и выйдите из аккаунта. После оценки мы сбросим аппарат при вас.</p></details></div>
+      </section>
+    </div>
+  </main>
+  <site-footer></site-footer>
+</body>
+</html>

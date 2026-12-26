@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Регистрация | Freez Store</title>
+  <meta name="description" content="Сохраним избранное, адрес и историю заказов.">
+  <meta property="og:title" content="Регистрация | Freez Store">
+  <meta property="og:description" content="Сохраним избранное, адрес и историю заказов.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#e9efeb">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/sofia-sans-extra-condensed-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/onest-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/site.js"></script>
+  <script src="js/phones.js" defer></script>
+  <script src="js/phone-art.js" defer></script>
+  <script src="js/tiles.js" defer></script>
+  <script src="js/auth.js" defer></script>
+</head>
+<body>
+  <site-header></site-header>
+  <main id="main" tabindex="-1">
+    <div class="auth">
+      <div class="auth__side auth__side--sky" data-art="iphone-air" aria-hidden="true"></div>
+      <div class="auth__main">
+        <h1>Регистрация</h1><p class="lead">Сохраним избранное, адрес и историю заказов.</p>
+        <form id="auth" method="post" novalidate>
+          <div class="field"><label for="name">Имя</label><input id="name" name="name" type="text" autocomplete="name" aria-describedby="name-h" required><small id="name-h"></small></div>
+          <div class="field"><label for="email">Почта</label><input id="email" name="email" type="email" autocomplete="email" aria-describedby="email-h" required><small id="email-h"></small></div>
+          <div class="field"><label for="password">Пароль</label><div class="field__box"><input id="password" name="password" type="password" autocomplete="new-password" aria-describedby="password-h" required><button type="button" data-peek>Показать</button></div><small id="password-h">Не меньше 8 символов</small></div>
+          <div class="field"><label for="repeat">Пароль ещё раз</label><div class="field__box"><input id="repeat" name="repeat" type="password" autocomplete="new-password" aria-describedby="repeat-h" required><button type="button" data-peek>Показать</button></div><small id="repeat-h"></small></div>
+          <button class="btn" type="submit">Создать аккаунт</button>
+          <p class="note" id="auth-note" role="status" hidden style="margin:0"></p>
+        </form>
+        <p>Уже есть аккаунт? <a href="login.html">Войти</a></p>
+      </div>
+    </div>
+  </main>
+  <site-footer></site-footer>
+</body>
+</html>

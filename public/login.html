@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Вход | Freez Store</title>
+  <meta name="description" content="Аккаунт нужен для заказов и избранного на всех устройствах.">
+  <meta property="og:title" content="Вход | Freez Store">
+  <meta property="og:description" content="Аккаунт нужен для заказов и избранного на всех устройствах.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#e9efeb">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/sofia-sans-extra-condensed-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/onest-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/site.js"></script>
+  <script src="js/phones.js" defer></script>
+  <script src="js/phone-art.js" defer></script>
+  <script src="js/tiles.js" defer></script>
+  <script src="js/auth.js" defer></script>
+</head>
+<body>
+  <site-header></site-header>
+  <main id="main" tabindex="-1">
+    <div class="auth">
+      <div class="auth__side " data-art="iphone-17-pro" aria-hidden="true"></div>
+      <div class="auth__main">
+        <h1>Вход</h1><p class="lead">Аккаунт нужен для заказов и избранного на всех устройствах.</p>
+        <form id="auth" method="post" novalidate>
+          <div class="field"><label for="email">Почта</label><input id="email" name="email" type="email" autocomplete="email" aria-describedby="email-h" required><small id="email-h"></small></div>
+          <div class="field"><label for="password">Пароль</label><div class="field__box"><input id="password" name="password" type="password" autocomplete="current-password" aria-describedby="password-h" required><button type="button" data-peek>Показать</button></div><small id="password-h"></small></div>
+          <button class="btn" type="submit">Войти</button>
+          <p class="note" id="auth-note" role="status" hidden style="margin:0"></p>
+        </form>
+        <p>Впервые здесь? <a href="register.html">Зарегистрироваться</a></p>
+      </div>
+    </div>
+  </main>
+  <site-footer></site-footer>
+</body>
+</html>

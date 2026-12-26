@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Каталог телефонов | Freez Store</title>
+  <meta name="description" content="Все телефоны магазина: фильтры по марке, задаче, системе и цене.">
+  <meta property="og:title" content="Каталог телефонов | Freez Store">
+  <meta property="og:description" content="Все телефоны магазина: фильтры по марке, задаче, системе и цене.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#e9efeb">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/sofia-sans-extra-condensed-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/onest-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/site.js"></script>
+  <script src="js/phones.js" defer></script>
+  <script src="js/phone-art.js" defer></script>
+  <script src="js/tiles.js" defer></script>
+  <script src="js/catalog.js" defer></script>
+</head>
+<body>
+  <site-header></site-header>
+  <main id="main" tabindex="-1">
+    <div class="wrap page">
+      <div class="page__head"><h1>Каталог</h1></div>
+      <div class="shop">
+        <details class="filters" open><summary>Фильтры</summary>
+          <form id="filters">
+            <fieldset><legend>Цена</legend><div><output class="range-out" id="max-out" for="f-max" style="font-size:32px"></output><input class="range" id="f-max" name="max" type="range" min="500000" max="24000000" step="500000" value="24000000" aria-label="Цена до"></div></fieldset>
+            <fieldset><legend>Для чего</legend><div id="f-task"></div></fieldset>
+            <fieldset><legend>Марка</legend><div id="f-brand"></div></fieldset>
+            <fieldset><legend>Система</legend><div id="f-os"></div></fieldset>
+            <button class="btn btn--ghost btn--small" type="button" data-reset>Сбросить</button>
+          </form>
+        </details>
+        <div>
+          <div class="shop__top"><p id="count" role="status"></p>
+            <label><span class="sr">Сортировка</span><select class="select" id="sort"><option value="">По умолчанию</option><option value="price">Сначала дешевле</option><option value="-price">Сначала дороже</option><option value="battery">Ёмкая батарея</option><option value="light">Самые лёгкие</option></select></label></div>
+          <div class="grid" id="list"></div>
+        </div>
+      </div>
+    </div>
+  </main>
+  <site-footer></site-footer>
+</body>
+</html>
